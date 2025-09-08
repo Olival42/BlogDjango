@@ -13,4 +13,4 @@ class CategorySerializer(serializers.ModelSerializer):
     
     class Meta:
         model = CategoryModel
-        fields = ['name']
+        fields = ['id', 'name']

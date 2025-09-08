@@ -6,7 +6,6 @@ from .serializers import CategorySerializer
 from .service import CategoryService
 from drf_yasg.utils import swagger_auto_schema
 from drf_yasg import openapi
-from rest_framework.decorators import api_view
 
 # Create your views here.
 class RegisterCategoryView(APIView):
